@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Soporte minimalista para auriculares">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <ellipse cx="200" cy="248" rx="92" ry="12" fill="#cbd5e1" opacity="0.6"/>
+  <!-- Base -->
+  <rect x="128" y="232" width="144" height="16" rx="6" fill="#334155"/>
+  <!-- Vertical stand -->
+  <path d="M190 232 L190 100 Q190 78 214 78 L224 78 Q228 78 228 82 L228 96 Q228 100 224 100 L212 100 L212 232 Z" fill="#475569"/>
+  <!-- Top curved cradle -->
+  <path d="M148 92 Q200 54 252 92 L244 104 Q200 72 156 104 Z" fill="#0f172a"/>
+  <!-- Subtle layer lines -->
+  <g stroke="#64748b" stroke-width="1" opacity="0.4">
+    <line x1="191" y1="125" x2="211" y2="125"/>
+    <line x1="191" y1="145" x2="211" y2="145"/>
+    <line x1="191" y1="165" x2="211" y2="165"/>
+    <line x1="191" y1="185" x2="211" y2="185"/>
+    <line x1="191" y1="205" x2="211" y2="205"/>
+  </g>
+  <!-- Headphone outline hint -->
+  <path d="M162 110 C162 56 238 56 238 110" fill="none" stroke="#0ea5e9" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <rect x="150" y="108" width="22" height="44" rx="10" fill="#0ea5e9" opacity="0.85"/>
+  <rect x="228" y="108" width="22" height="44" rx="10" fill="#0ea5e9" opacity="0.85"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Maceta geométrica para suculenta">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <ellipse cx="200" cy="242" rx="84" ry="11" fill="#cbd5e1" opacity="0.6"/>
+  <!-- Succulent leaves -->
+  <g fill="#16a34a" stroke="#14532d" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M200 144 C172 134 152 108 164 88 C178 92 194 114 200 144 Z"/>
+    <path d="M200 144 C228 134 248 108 236 88 C222 92 206 114 200 144 Z"/>
+    <path d="M200 142 C180 112 180 76 200 58 C220 76 220 112 200 142 Z" fill="#22c55e"/>
+    <path d="M196 146 C158 148 132 132 134 114 C154 112 178 126 196 146 Z" fill="#15803d"/>
+    <path d="M204 146 C242 148 268 132 266 114 C246 112 222 126 204 146 Z" fill="#15803d"/>
+  </g>
+  <!-- Low-poly geometric planter facets -->
+  <polygon points="122,146 278,146 246,238 154,238" fill="#d97706" stroke="#92400e" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="122,146 200,146 168,196" fill="#f59e0b"/>
+  <polygon points="200,146 278,146 232,196" fill="#b45309"/>
+  <polygon points="200,146 168,196 232,196" fill="#fbbf24"/>
+  <polygon points="168,196 154,238 200,238" fill="#d97706"/>
+  <polygon points="232,196 246,238 200,238" fill="#92400e"/>
+  <polygon points="168,196 232,196 200,238" fill="#f59e0b"/>
+  <!-- Rim -->
+  <rect x="118" y="138" width="164" height="12" rx="4" fill="#92400e"/>
+</svg>

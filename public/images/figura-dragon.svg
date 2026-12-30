@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Figura dragón articulado">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <ellipse cx="200" cy="240" rx="125" ry="12" fill="#cbd5e1" opacity="0.65"/>
+  <!-- Articulated body segments -->
+  <g fill="#4f46e5" stroke="#312e81" stroke-width="2">
+    <circle cx="96" cy="204" r="14"/>
+    <circle cx="122" cy="190" r="17"/>
+    <circle cx="152" cy="176" r="20"/>
+    <circle cx="186" cy="166" r="23"/>
+    <circle cx="222" cy="162" r="22"/>
+    <circle cx="256" cy="152" r="18"/>
+  </g>
+  <!-- Head -->
+  <path d="M266 138 L312 128 L322 146 L296 158 L272 158 Z" fill="#6366f1" stroke="#312e81" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Horns -->
+  <path d="M276 134 L264 106 L284 128 Z" fill="#818cf8" stroke="#312e81" stroke-width="1.5"/>
+  <path d="M290 132 L286 102 L300 128 Z" fill="#818cf8" stroke="#312e81" stroke-width="1.5"/>
+  <!-- Eye -->
+  <circle cx="298" cy="140" r="3" fill="#fef08a"/>
+  <!-- Dorsal spines -->
+  <g fill="#a5b4fc">
+    <polygon points="118,173 122,158 128,173"/>
+    <polygon points="146,156 152,138 159,156"/>
+    <polygon points="180,143 186,122 193,143"/>
+    <polygon points="216,140 222,121 229,140"/>
+  </g>
+  <!-- Wing -->
+  <path d="M188 152 L144 86 L202 118 L236 82 L226 146 Z" fill="#6366f1" opacity="0.82" stroke="#312e81" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Tail tip -->
+  <polygon points="84,208 62,216 84,220" fill="#818cf8" stroke="#312e81" stroke-width="1.5"/>
+  <!-- Front legs -->
+  <rect x="234" y="176" width="12" height="50" rx="5" fill="#4338ca"/>
+  <rect x="166" y="184" width="12" height="44" rx="5" fill="#4338ca"/>
+</svg>

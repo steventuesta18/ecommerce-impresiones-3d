@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Soporte ajustable para teléfono">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <ellipse cx="200" cy="244" rx="96" ry="10" fill="#cbd5e1" opacity="0.6"/>
+  <!-- Stand base -->
+  <path d="M126 226 L274 226 L264 240 L136 240 Z" fill="#1e293b"/>
+  <!-- Adjustable arm -->
+  <path d="M224 226 L196 146 L216 140 L248 226 Z" fill="#475569"/>
+  <circle cx="206" cy="144" r="9" fill="#0f172a"/>
+  <circle cx="206" cy="144" r="4" fill="#94a3b8"/>
+  <!-- Phone body -->
+  <g transform="rotate(-14 190 148)">
+    <rect x="148" y="66" width="84" height="156" rx="14" fill="#0f172a"/>
+    <rect x="155" y="74" width="70" height="140" rx="10" fill="#38bdf8" opacity="0.22"/>
+    <rect x="176" y="79" width="28" height="5" rx="2.5" fill="#475569"/>
+    <!-- Screen minimal UI -->
+    <rect x="166" y="102" width="48" height="8" rx="4" fill="#bae6fd" opacity="0.8"/>
+    <rect x="166" y="118" width="32" height="6" rx="3" fill="#bae6fd" opacity="0.5"/>
+    <rect x="166" y="140" width="48" height="44" rx="6" fill="#0284c7" opacity="0.35"/>
+  </g>
+  <!-- Bottom lip hook -->
+  <path d="M150 202 L150 226 L192 226 L192 216 L160 216 L160 202 Z" fill="#f97316"/>
+</svg>
