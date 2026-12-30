@@ -29,7 +29,7 @@ export const products = [
     material: 'Resina',
     precio: 29.9,
     categoria: 'Figuras',
-    disponible: false,
+    disponible: true,
     imagenUrl: '/images/figura-dragon.svg',
   },
   {

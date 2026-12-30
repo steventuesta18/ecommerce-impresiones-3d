@@ -43,7 +43,7 @@ export function ProductCard({ product }) {
 
         <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-4">
           <span className="text-lg font-bold text-slate-900">
-            ${precio.toFixed(2)}
+            S/{precio.toFixed(2)}
           </span>
           <span
             className={`text-xs font-semibold ${
